@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ADD THIS GLOBAL RULE */
+body {
+  overflow-x: hidden; /* Prevents horizontal scroll without breaking sticky */
+  background-color: black;
+}
