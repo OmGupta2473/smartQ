@@ -41,6 +41,7 @@ export default function LandingPage() {
 /* ================= NAVBAR ================= */
 
 function Navbar() {
+  const navigate = useNavigate()
   const [scrolled, setScrolled] = useState(false)
 
   useEffect(() => {
@@ -63,7 +64,12 @@ function Navbar() {
           <a href="#" className="hover:text-white transition cursor-pointer">Company</a>
           <a href="#" className="hover:text-white transition cursor-pointer">Contact</a>
         </div>
-        <button className="ml-2 px-4 py-1.5 rounded-full bg-white text-black text-sm font-medium hover:bg-white/90 transition">
+        
+        {/* UPDATED BUTTON: Navigates to /auth */}
+        <button 
+          onClick={() => navigate('/auth')}
+          className="ml-2 px-4 py-1.5 rounded-full bg-white text-black text-sm font-medium hover:bg-white/90 transition"
+        >
           Register Your Shop
         </button>
       </nav>
